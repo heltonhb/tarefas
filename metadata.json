@@ -1,0 +1,6 @@
+{
+  "name": "Taskopolis 3D",
+  "description": "Transforme sua lista do Google Tasks em uma cidade 3D isométrica e gamificada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
